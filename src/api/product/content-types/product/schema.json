@@ -33,6 +33,12 @@
       "target": "api::category.category",
       "inversedBy": "products"
     },
+    "sub_category": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::sub-category.sub-category",
+      "inversedBy": "products"
+    },
     "key_specifications": {
       "type": "component",
       "component": "shared.specification",

@@ -41,6 +41,12 @@
     },
     "slug": {
       "type": "uid"
+    },
+    "sub_category": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::sub-category.sub-category",
+      "mappedBy": "category"
     }
   }
 }
