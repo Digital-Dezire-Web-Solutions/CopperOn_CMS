@@ -29,9 +29,9 @@
     },
     "category": {
       "type": "relation",
-      "relation": "oneToOne",
+      "relation": "manyToOne",
       "target": "api::category.category",
-      "inversedBy": "sub_category"
+      "inversedBy": "sub_categories"
     },
     "products": {
       "type": "relation",
