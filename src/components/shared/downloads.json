@@ -17,6 +17,19 @@
         "videos",
         "audios"
       ]
+    },
+    "version": {
+      "type": "string"
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "Catalogues",
+        "Datasheets",
+        "Compliance",
+        "Warranty",
+        "Specifications"
+      ]
     }
   },
   "config": {}

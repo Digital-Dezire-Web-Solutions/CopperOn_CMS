@@ -22,6 +22,21 @@
     },
     "message": {
       "type": "text"
+    },
+    "company": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "industry": {
+      "type": "string"
+    },
+    "interest": {
+      "type": "string"
+    },
+    "projectName": {
+      "type": "string"
     }
   }
 }

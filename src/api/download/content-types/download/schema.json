@@ -17,6 +17,7 @@
     "category": {
       "type": "enumeration",
       "enum": [
+        "Catalogues",
         "Datasheets",
         "Compliance",
         "Warranty",
@@ -32,6 +33,9 @@
         "videos",
         "audios"
       ]
+    },
+    "version": {
+      "type": "string"
     }
   }
 }

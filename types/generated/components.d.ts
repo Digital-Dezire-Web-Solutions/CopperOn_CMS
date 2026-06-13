@@ -48,8 +48,10 @@ export interface SharedContactInfo extends Struct.ComponentSchema {
   };
   attributes: {
     label: Schema.Attribute.String;
-    type: Schema.Attribute.Enumeration<['location', 'email', 'phone']>;
-    value: Schema.Attribute.String;
+    type: Schema.Attribute.Enumeration<
+      ['location', 'email', 'phone', 'office_hour', 'map']
+    >;
+    value: Schema.Attribute.Text;
   };
 }
 
@@ -100,8 +102,12 @@ export interface SharedDownloads extends Struct.ComponentSchema {
     displayName: 'Downloads';
   };
   attributes: {
+    category: Schema.Attribute.Enumeration<
+      ['Catalogues', 'Datasheets', 'Compliance', 'Warranty', 'Specifications']
+    >;
     file: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
     title: Schema.Attribute.String;
+    version: Schema.Attribute.String;
   };
 }
 

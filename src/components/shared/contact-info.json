@@ -9,14 +9,16 @@
       "type": "string"
     },
     "value": {
-      "type": "string"
+      "type": "text"
     },
     "type": {
       "type": "enumeration",
       "enum": [
         "location",
         "email",
-        "phone"
+        "phone",
+        "office_hour",
+        "map"
       ]
     }
   },

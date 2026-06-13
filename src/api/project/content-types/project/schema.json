@@ -17,23 +17,6 @@
     "slug": {
       "type": "uid"
     },
-    "region": {
-      "type": "enumeration",
-      "enum": [
-        "USA Projects",
-        "MEA Projects",
-        "Asia-Pacific Projects"
-      ]
-    },
-    "location": {
-      "type": "string"
-    },
-    "sector": {
-      "type": "string"
-    },
-    "infrastructure": {
-      "type": "string"
-    },
     "image": {
       "type": "media",
       "multiple": true,
@@ -42,6 +25,48 @@
         "files",
         "videos",
         "audios"
+      ]
+    },
+    "location": {
+      "type": "string"
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "Telecom",
+        "Data Center",
+        "Transportation",
+        "Government",
+        "Smart City",
+        "Oil & Gas",
+        "Enterprise Infrastructure"
+      ]
+    },
+    "technology": {
+      "type": "enumeration",
+      "enum": [
+        "FTTx",
+        "Structured Cabling",
+        "Fiber Optic Infrastructure",
+        "Data Center Infrastructure",
+        "OSP Fiber Network",
+        "Telecom Backbone"
+      ]
+    },
+    "region": {
+      "type": "enumeration",
+      "enum": [
+        "Middle East",
+        "Africa",
+        "Asia Pacific",
+        "North America"
+      ]
+    },
+    "featuredProject": {
+      "type": "enumeration",
+      "enum": [
+        "Yes",
+        "No"
       ]
     }
   }

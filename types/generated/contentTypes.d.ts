@@ -569,10 +569,14 @@ export interface ApiContactLeadContactLead extends Struct.CollectionTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
+    company: Schema.Attribute.String;
+    country: Schema.Attribute.String;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
     email: Schema.Attribute.Email;
+    industry: Schema.Attribute.String;
+    interest: Schema.Attribute.String;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
       'oneToMany',
@@ -582,6 +586,7 @@ export interface ApiContactLeadContactLead extends Struct.CollectionTypeSchema {
     message: Schema.Attribute.Text;
     name: Schema.Attribute.String;
     phone: Schema.Attribute.String;
+    projectName: Schema.Attribute.String;
     publishedAt: Schema.Attribute.DateTime;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -629,7 +634,7 @@ export interface ApiDownloadDownload extends Struct.CollectionTypeSchema {
   };
   attributes: {
     category: Schema.Attribute.Enumeration<
-      ['Datasheets', 'Compliance', 'Warranty', 'Specifications']
+      ['Catalogues', 'Datasheets', 'Compliance', 'Warranty', 'Specifications']
     >;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -646,6 +651,7 @@ export interface ApiDownloadDownload extends Struct.CollectionTypeSchema {
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    version: Schema.Attribute.String;
   };
 }
 
@@ -840,14 +846,25 @@ export interface ApiProjectProject extends Struct.CollectionTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
+    category: Schema.Attribute.Enumeration<
+      [
+        'Telecom',
+        'Data Center',
+        'Transportation',
+        'Government',
+        'Smart City',
+        'Oil & Gas',
+        'Enterprise Infrastructure',
+      ]
+    >;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    featuredProject: Schema.Attribute.Enumeration<['Yes', 'No']>;
     image: Schema.Attribute.Media<
       'images' | 'files' | 'videos' | 'audios',
       true
     >;
-    infrastructure: Schema.Attribute.String;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
       'oneToMany',
@@ -858,10 +875,19 @@ export interface ApiProjectProject extends Struct.CollectionTypeSchema {
     name: Schema.Attribute.String;
     publishedAt: Schema.Attribute.DateTime;
     region: Schema.Attribute.Enumeration<
-      ['USA Projects', 'MEA Projects', 'Asia-Pacific Projects']
+      ['Middle East', 'Africa', 'Asia Pacific', 'North America']
     >;
-    sector: Schema.Attribute.String;
     slug: Schema.Attribute.UID;
+    technology: Schema.Attribute.Enumeration<
+      [
+        'FTTx',
+        'Structured Cabling',
+        'Fiber Optic Infrastructure',
+        'Data Center Infrastructure',
+        'OSP Fiber Network',
+        'Telecom Backbone',
+      ]
+    >;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
