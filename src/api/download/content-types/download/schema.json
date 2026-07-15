@@ -17,11 +17,11 @@
     "category": {
       "type": "enumeration",
       "enum": [
-        "Catalogues",
+        "Engineering Specifications & Standards",
+        "Warranty & Performance Assurance",
+        "Product Catalogues",
         "Datasheets",
-        "Compliance",
-        "Warranty",
-        "Specifications"
+        "Certifications"
       ]
     },
     "file": {

@@ -634,7 +634,13 @@ export interface ApiDownloadDownload extends Struct.CollectionTypeSchema {
   };
   attributes: {
     category: Schema.Attribute.Enumeration<
-      ['Catalogues', 'Datasheets', 'Compliance', 'Warranty', 'Specifications']
+      [
+        'Engineering Specifications & Standards',
+        'Warranty & Performance Assurance',
+        'Product Catalogues',
+        'Datasheets',
+        'Certifications',
+      ]
     >;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
