@@ -47,6 +47,9 @@
       "relation": "oneToMany",
       "target": "api::sub-category.sub-category",
       "mappedBy": "category"
+    },
+    "order": {
+      "type": "integer"
     }
   }
 }
