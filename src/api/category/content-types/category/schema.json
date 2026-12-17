@@ -14,17 +14,17 @@
     "name": {
       "type": "string"
     },
-    "solution": {
+    "solutions": {
       "type": "relation",
-      "relation": "manyToOne",
+      "relation": "manyToMany",
       "target": "api::solution.solution",
       "inversedBy": "categories"
     },
     "products": {
       "type": "relation",
-      "relation": "oneToMany",
+      "relation": "manyToMany",
       "target": "api::product.product",
-      "mappedBy": "category"
+      "mappedBy": "categories"
     },
     "description": {
       "type": "text"

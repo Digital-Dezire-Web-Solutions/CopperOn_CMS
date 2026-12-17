@@ -32,9 +32,9 @@
     },
     "categories": {
       "type": "relation",
-      "relation": "oneToMany",
+      "relation": "manyToMany",
       "target": "api::category.category",
-      "mappedBy": "solution"
+      "mappedBy": "solutions"
     },
     "order": {
       "type": "integer"

@@ -35,9 +35,9 @@
     },
     "products": {
       "type": "relation",
-      "relation": "oneToMany",
+      "relation": "manyToMany",
       "target": "api::product.product",
-      "mappedBy": "sub_category"
+      "mappedBy": "sub_categories"
     },
     "order": {
       "type": "integer"

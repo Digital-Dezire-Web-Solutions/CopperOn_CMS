@@ -27,15 +27,15 @@
     "part_number": {
       "type": "uid"
     },
-    "category": {
+    "categories": {
       "type": "relation",
-      "relation": "manyToOne",
+      "relation": "manyToMany",
       "target": "api::category.category",
       "inversedBy": "products"
     },
-    "sub_category": {
+    "sub_categories": {
       "type": "relation",
-      "relation": "manyToOne",
+      "relation": "manyToMany",
       "target": "api::sub-category.sub-category",
       "inversedBy": "products"
     },
