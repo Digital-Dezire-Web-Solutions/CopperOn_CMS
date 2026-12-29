@@ -24,9 +24,6 @@
     "product_name": {
       "type": "string"
     },
-    "part_number": {
-      "type": "uid"
-    },
     "categories": {
       "type": "relation",
       "relation": "manyToMany",
