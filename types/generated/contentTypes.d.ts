@@ -831,6 +831,7 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
       Schema.Attribute.Private;
     order: Schema.Attribute.Integer;
     part_number: Schema.Attribute.UID;
+    part_numbers: Schema.Attribute.Component<'shared.part-numbers', true>;
     product_name: Schema.Attribute.String;
     publishedAt: Schema.Attribute.DateTime;
     related_products: Schema.Attribute.Relation<

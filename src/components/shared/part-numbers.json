@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_shared_part_numbers",
+  "info": {
+    "displayName": "part_numbers"
+  },
+  "options": {},
+  "attributes": {
+    "part_number": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

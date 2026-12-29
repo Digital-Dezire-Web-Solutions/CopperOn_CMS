@@ -66,6 +66,11 @@
     },
     "order": {
       "type": "integer"
+    },
+    "part_numbers": {
+      "type": "component",
+      "component": "shared.part-numbers",
+      "repeatable": true
     }
   }
 }

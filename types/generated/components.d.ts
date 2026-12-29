@@ -153,6 +153,16 @@ export interface SharedMedia extends Struct.ComponentSchema {
   };
 }
 
+export interface SharedPartNumbers extends Struct.ComponentSchema {
+  collectionName: 'components_shared_part_numbers';
+  info: {
+    displayName: 'part_numbers';
+  };
+  attributes: {
+    part_number: Schema.Attribute.String;
+  };
+}
+
 export interface SharedPhilosophy extends Struct.ComponentSchema {
   collectionName: 'components_shared_philosophies';
   info: {
@@ -275,6 +285,7 @@ declare module '@strapi/strapi' {
       'shared.footer-link': SharedFooterLink;
       'shared.items': SharedItems;
       'shared.media': SharedMedia;
+      'shared.part-numbers': SharedPartNumbers;
       'shared.philosophy': SharedPhilosophy;
       'shared.quote': SharedQuote;
       'shared.rich-text': SharedRichText;
