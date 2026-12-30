@@ -819,6 +819,7 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
       Schema.Attribute.Private;
     datasheet: Schema.Attribute.Component<'shared.downloads', true>;
     image: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
+    key_specification: Schema.Attribute.RichText;
     key_specifications: Schema.Attribute.Component<
       'shared.specification',
       true

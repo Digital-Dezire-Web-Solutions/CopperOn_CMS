@@ -68,6 +68,9 @@
       "type": "component",
       "component": "shared.part-numbers",
       "repeatable": true
+    },
+    "key_specification": {
+      "type": "richtext"
     }
   }
 }
