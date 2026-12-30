@@ -36,11 +36,6 @@
       "target": "api::sub-category.sub-category",
       "inversedBy": "products"
     },
-    "key_specifications": {
-      "type": "component",
-      "component": "shared.specification",
-      "repeatable": true
-    },
     "technical_description": {
       "type": "blocks"
     },
